@@ -3,6 +3,9 @@
   "workspaces": {
     "": {
       "name": "wxt-starter",
+      "dependencies": {
+        "modern-monaco": "^0.1.8",
+      },
       "devDependencies": {
         "typescript": "^5.8.3",
         "wxt": "^0.20.6",
@@ -537,6 +540,8 @@
     "minimist": ["minimist@1.2.8", "", {}, "sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA=="],
 
     "mlly": ["mlly@1.8.0", "", { "dependencies": { "acorn": "^8.15.0", "pathe": "^2.0.3", "pkg-types": "^1.3.1", "ufo": "^1.6.1" } }, "sha512-l8D9ODSRWLe2KHJSifWGwBqpTZXIXTeo8mlKjY+E2HAakaTeNpqAyBZ8GSqLzHgw4XmHmC8whvpjJNMbFZN7/g=="],
+
+    "modern-monaco": ["modern-monaco@0.1.8", "", { "peerDependencies": { "typescript": ">= 5.0.0" } }, "sha512-3iRhH3wIk6QAngjUH3FwYlkT5p/JPHH4BnCV0LT9RbVuPZOYIZKOs/qw3amFZc5qmwBgXxwf2Dl9KyWvhPQZRg=="],
 
     "ms": ["ms@2.1.3", "", {}, "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA=="],
 

@@ -1,6 +1,6 @@
 {
-  "name": "wxt-starter",
-  "description": "manifest.json description",
+  "name": "hyperedit",
+  "description": "Write smarter anywhere — replace plain textareas with a powerful editor.",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -17,5 +17,8 @@
   "devDependencies": {
     "typescript": "^5.8.3",
     "wxt": "^0.20.6"
+  },
+  "dependencies": {
+    "modern-monaco": "^0.1.8"
   }
 }
